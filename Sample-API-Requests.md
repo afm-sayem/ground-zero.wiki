@@ -12,8 +12,8 @@
 - Include multiple related information - `movies?include=[<relation1>, <relation2>]`: http://api-server-seed.herokuapp.com/movies?include=[director,artists]
 
 ## Order:
-- Order by a property - `/movies?order=<property>`: http://api-server-seed.herokuapp.com/movies?order=released
-- Order by a property in descending order - `/movies?order=-<property>`: http://api-server-seed.herokuapp.com/movies?order=-released
+- Order by a property - `/movies?sort=<property>`: http://api-server-seed.herokuapp.com/movies?sort=released
+- Order by a property in descending order - `/movies?sort=-<property>`: http://api-server-seed.herokuapp.com/movies?sort=-released
 
 ## Pagination:
 - Define page size - `/movies?page[size]=<page_size>`: http://api-server-seed.herokuapp.com/movies?page[size]=2
