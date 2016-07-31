@@ -17,4 +17,4 @@
 
 ## Pagination:
 - Define page size - `/movies?page[size]=<page_size>`: http://api-server-seed.herokuapp.com/movies?page[size]=2
-- Define page skip - `/movies?page[skip]=<skip_value>`: http://api-server-seed.herokuapp.com/movies?page[size]=2&page[skip]=1
+- Jump to a page - `/movies?page[number]=<page_number>`: http://api-server-seed.herokuapp.com/movies?page[size]=2&page[number]=1
