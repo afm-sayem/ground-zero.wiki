@@ -8,13 +8,13 @@
 - Search movie titles with spelling mistake - `/movies?where[title:search]=<misspelled_search_text>`: http://gz-movies.herokuapp.com/movies?where[title:search]=Martan
 
 ## Include related data:
-- Include a related information - `/movies?include=[<relation>]`: http://api-server-seed.herokuapp.com/movies?include=[director]
-- Include multiple related information - `movies?include=[<relation1>, <relation2>]`: http://api-server-seed.herokuapp.com/movies?include=[director,artists]
+- Include a related information - `/movies?include=[<relation>]`: http://gz-movies.herokuapp.com/movies?include=[director]
+- Include multiple related information - `movies?include=[<relation1>, <relation2>]`: http://gz-movies.herokuapp.com/movies?include=[director,artists]
 
 ## Order:
-- Order by a property - `/movies?sort=<property>`: http://api-server-seed.herokuapp.com/movies?sort=released
-- Order by a property in descending order - `/movies?sort=-<property>`: http://api-server-seed.herokuapp.com/movies?sort=-released
+- Order by a property - `/movies?sort=<property>`: http://gz-movies.herokuapp.com/movies?sort=released
+- Order by a property in descending order - `/movies?sort=-<property>`: http://gz-movies.herokuapp.com/movies?sort=-released
 
 ## Pagination:
-- Define page size - `/movies?page[size]=<page_size>`: http://api-server-seed.herokuapp.com/movies?page[size]=2
-- Jump to a page - `/movies?page[number]=<page_number>`: http://api-server-seed.herokuapp.com/movies?page[size]=2&page[number]=1
+- Define page size - `/movies?page[size]=<page_size>`: http://gz-movies.herokuapp.com/movies?page[size]=2
+- Jump to a page - `/movies?page[number]=<page_number>`: http://gz-movies.herokuapp.com/movies?page[size]=2&page[number]=1
